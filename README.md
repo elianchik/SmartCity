@@ -1,4 +1,4 @@
-# Smart City Problem Management System
+# Smart City Problem System
 
 Учебный проект по проектированию информационной системы управления
 городскими проблемами (умный город).
