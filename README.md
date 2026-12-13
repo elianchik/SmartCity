@@ -9,10 +9,17 @@
 
 ## Этапы проекта
 
-| Этап | № | Задание | Папка | Статус |
-|------|---|---------|-------|--------|
-| Верхнеуровневый анализ | 1 | Vision & Scope | [01-vision-scope](01-vision-scope/) | ✅ Готово |
-| Верхнеуровневый анализ | 2 | Use Case Diagram | [02-use-case-diagram](02-use-case-diagram/) | ✅ Готово |
-| Анализ предметной области | 3 | Activity Diagrams (2–3 процесса) | [03-activity-diagrams](03-activity-diagrams/) | В работе |
-| Анализ предметной области | 4 | Термины, бизнес-правила, сущности | [04-domain-model](04-domain-model/) | ✅ Готово |
+| Этап | № | Задание | Папка | Исполнитель |
+|------|---|---------|-------|-------------|
+| Верхнеуровневый анализ | 1 | Vision & Scope | [01-vision-scope](01-vision-scope/) | Полина |
+| Верхнеуровневый анализ | 2 | Use Case Diagram | [02-use-case-diagram](02-use-case-diagram/) | Элина |
+| Анализ предметной области | 3 | Activity Diagrams (2–3 процесса) | [03-activity-diagrams](03-activity-diagrams/) | Ульяна, Марк |
+| Анализ предметной области | 4 | Термины, бизнес-правила, сущности | [04-domain-model](04-domain-model/) | Арслан |
+| Проектирование | 5 | User Story | [05-user-story](05-user-story/) | Полина |
+| Проектирование | 6 | Classes Diagrams | [06-classes-diagrams](06-classes-diagrams/) | Марк |
+| Проектирование | 7 | State Diagrams | [07-state-diagrams](07-state-diagrams/) | Ульяна |
+| Архитектура | 8 | C4-C1 System Context (внешние интерфейсы) | [08-c4-c1-system-context](08-c4-c1-system-context/) | Элина |
+| Архитектура | 9 |  |  | Арслан |
+| Архитектура | 10 |  |  |  |
+| Архитектура | 11 |  |  | Элина |
 
