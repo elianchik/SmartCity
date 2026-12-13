@@ -18,8 +18,8 @@
 | Проектирование | 5 | User Story | [05-user-story](05-user-story/) | Полина |
 | Проектирование | 6 | Classes Diagrams | [06-classes-diagrams](06-classes-diagrams/) | Марк |
 | Проектирование | 7 | State Diagrams | [07-state-diagrams](07-state-diagrams/) | Ульяна |
-| Архитектура | 8 | C4-C1 System Context (внешние интерфейсы) | [08-c4-c1-system-context](08-c4-c1-system-context/) | Элина |
+| Архитектура | 8 | C4-C1 System Context (контекст системы) | [08-c4-c1-system-context](08-c4-c1-system-context/) | Элина |
 | Архитектура | 9 | Список ключевых нефункциональных требований (NFR) |  | Арслан |
 | Архитектура | 10 | 2–3 ключевых решения об архитектуре, оформленные в ADR |  |  |
-| Архитектура | 11 | C4-C2 Containers (Контейнеры) |  | Элина |
+| Архитектура | 11 | C4-C2 Containers (контейнеры) |  | Элина |
 
